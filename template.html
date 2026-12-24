@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#111b2a">
+<title>დროში დაკარგული რაინდის ქრონიკები</title>
+<style id="site-style">__STYLE__</style>
+</head>
+<body>
+<div class="sky" id="sky" aria-hidden="true"></div>
+<header class="topbar">
+  <div class="top-inner">
+  <div class="brand"><button type="button" class="crest" id="crest" aria-label="ქრონიკების გერბი" title="ქრონიკები">♛</button><span>რაინდის ქრონიკები</span></div>
+  <div class="audio-top">
+    <button type="button" class="audio-toggle" id="bg-toggle" aria-pressed="false"><span id="bg-symbol">♪</span><span id="bg-label">მუსიკა გამორთულია</span></button>
+    <label for="volume" class="volume-label" title="ფონური მუსიკის ხმის დონე"><span>◖</span><input id="volume" aria-label="ფონური მუსიკის ხმის დონე" type="range" min="0" max="100" value="32"></label>
+  </div>
+  </div>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="footer"><span class="ornament">✧</span><span>შენი რაინდი — ყველა დროში.</span><span class="ornament">✧</span></footer>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<div id="modal-root"></div>
+<audio id="background-audio" loop preload="none"></audio>
+<audio id="clue-audio" preload="metadata"></audio>
+<script type="application/json" id="config-data">__CONFIG__</script>
+<script id="app-script">__SCRIPT__</script>
+</body>
+</html>
